@@ -6,6 +6,7 @@ package example.plugin;
 import ru.whoisamyy.api.plugins.Plugin;
 import ru.whoisamyy.api.plugins.Version;
 
+@PluginClass(isMainClass = true, pluginName = "example-plugin")
 public class ExamplePlugin extends Plugin {
     public ExamplePlugin(String name) {
         super(name);
