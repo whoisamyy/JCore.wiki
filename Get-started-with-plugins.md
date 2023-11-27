@@ -70,4 +70,7 @@ Or you can do this:
 ```
 As you can see, the first method, by adding the @EventListener annotation, is inconvenient to use because of the required @EventParameter annotation for method parameters. When the second one provides an easier way to declare an event listener, but not the most convenient access to the passed event parameters.
 ## Testing
-To test your plugin you need to compile it first, see how to do it [here](https://github.com/whoisamyy/JCore/wiki/Creating-plugin#compiling)
+1. To test your plugin you need to compile and import it first, see how to do it [here](https://github.com/whoisamyy/JCore/wiki/Creating-plugin#compiling)
+2. Then you need to create .exe of the Geometry Dash with your server link, you can use [this](https://github.com/Masaddox/GDEXE-PathsRipper) for example.
+3. The game will need to trigger the necessary events. In this case: like something (level or comment). Output should look like this:
+    - ![output](https://media.discordapp.net/attachments/893592920597360641/1178796781782442105/image.png?ex=6577730d&is=6564fe0d&hm=b0e0515992625407269b06515cc7aea386f1a81ed8c14bc5f8aad63550581c7b&=&format=webp)
