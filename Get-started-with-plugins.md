@@ -70,4 +70,4 @@ Or you can do this:
 ```
 As you can see, the first method, by adding the @EventListener annotation, is inconvenient to use because of the required @EventParameter annotation for method parameters. When the second one provides an easier way to declare an event listener, but not the most convenient access to the passed event parameters.
 ## Testing
-To test your plugin you need to compile it first, see how to do it 
+To test your plugin you need to compile it first, see how to do it [here](https://github.com/whoisamyy/JCore/wiki/Creating-plugin#compiling)
