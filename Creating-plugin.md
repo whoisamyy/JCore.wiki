@@ -24,3 +24,18 @@ First, you need to create the project and import last version of [plugin](https:
         </dependency>
       ```
 ###### there are some problems with importing .core, but you are unlikely to need it to create a plugin
+
+## Compiling
+For gradle: 
+* `gradle jar` <br>
+
+For maven:
+* `mvn jar`
+
+## Importing plugin
+### Step 1
+This step is extremely easy. It is enough just to transfer the plugin file to core/plugins and run the kernel (core.jar).
+### Step 2
+Make sure that your plugin has been downloaded by checking the log for the presence of the package name of your plugin. If there is one, it means that the plugin has been loaded.
+### Step 3
+Enjoy because it somehow works (without critical bugs)
