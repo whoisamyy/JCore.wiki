@@ -1,4 +1,5 @@
-
+# Adding Event Listeners
+## @EventListener annotation
 You may need _event listeners_. To add them, you need to create a method annotated with @EventListener:
 ```java
     @EventListener(endpointName = EndpointName.LIKE)
@@ -18,6 +19,7 @@ You may need _event listeners_. To add them, you need to create a method annotat
         }
     }
 ```
+## Plugin::onEvent method
 Or you can use _Plugin::onEvent_ method in _initialize_:
 ```java
     @Override
@@ -41,4 +43,5 @@ Or you can use _Plugin::onEvent_ method in _initialize_:
         });
     }
 ```
+## Difference
 As you can see, the first method, by adding the @EventListener annotation, is inconvenient to use because of the required @EventParameter annotation for method parameters. When the second one provides an easier way to declare an event listener, but not the most convenient access to the passed event parameters.
