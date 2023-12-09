@@ -1,7 +1,8 @@
 # Adding and creating console commands
 ## Creating 
 Sometimes, to facilitate administration, it is necessary to test some innovations or systems in the console. There are console commands for such cases. Let's look at the process of creating them: 
-- Creating the class of console command
+
+- Creating the class of console command 
 ```java
 package example.plugin;
 
@@ -14,7 +15,7 @@ Now we have created a class that will contain the logic of executing the command
 
 - Implementing logic
 ```java
-    package example.plugin;
+package example.plugin;
 
 import ru.whoisamyy.api.console.AbstractConsoleCommand;
 import ru.whoisamyy.api.gd.objects.Account;
@@ -29,8 +30,8 @@ public class ExampleConsoleCommand extends AbstractConsoleCommand {
 }
 
 ```
-Here we create the GetUserName method with the int userID parameter, containing the logic of our new console command. 
-It is important to note that this method is identified by @ConsoleCommand with the parameters: name = "getPlayerName" and help = "example command". This is needed to mark method as command executor, so we can use it later
+Here we create the _GetUserName _method with the _int userID_ parameter, containing the logic of our new console command. 
+It is important to note that this method is identified by @ConsoleCommand with the parameters:` name = "getPlayerName"` and _help = "example command"_. This is needed to mark method as command executor, so we can use it later
 
 - Registering a command
 ```java
