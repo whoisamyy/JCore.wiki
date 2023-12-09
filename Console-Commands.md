@@ -46,4 +46,4 @@ It's simple: we add the _Plugin::registerConsoleCommand()_ method to _ExamplePlu
 Now we can compile plugin and try to call our new command:
 ![output](https://media.discordapp.net/attachments/893592920597360641/1183164980984545430/image.png?ex=65875741&is=6574e241&hm=9385b655ff100a2922bd570b3a8a18db030dea78eaa03a53ddd8576a4aabf25e&=&format=webp&quality=lossless)
 
-You can also do it using kotlin. More about it here
+You can also do it using kotlin. More about it [here](https://github.com/whoisamyy/JCore/wiki/Console-Commands)
