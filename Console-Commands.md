@@ -30,7 +30,7 @@ public class ExampleConsoleCommand extends AbstractConsoleCommand {
 }
 
 ```
-Here we create the _GetUserName _method with the _int userID_ parameter, containing the logic of our new console command. 
+Here we create the _GetUserName_ method with the _int userID_ parameter, containing the logic of our new console command. 
 It is important to note that this method is identified by @ConsoleCommand with the parameters:` name = "getPlayerName"` and _help = "example command"_. This is needed to mark method as command executor, so we can use it later
 
 - Registering a command
