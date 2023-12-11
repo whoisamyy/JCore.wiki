@@ -5,25 +5,18 @@ A plugin is a way of interacting with data sent to the server. It can be used to
 ## Creation
 First, you need to create the project and import last version of [plugin](https://github.com/whoisamyy/JCore/releases/download/alpha-0.0.2/plugin-0.0.2.jar).
 - If you are using gradle
-    - Add to your build.gradle file <br> `implementation(files("C:/path/to/plugin.jar"))`
+    - ```kotlin
+        implementation("io.github.whoisamyy:core:0.0.3-release")
+      ```
+
 - If you are using maven
     - ```xml
         <dependency>
-            <groupId>ru.whoisamyy</groupId>
-            <artifactId>api</artifactId>
-            <version>0.0.2-RELEASE</version> <!--Last version of plugin.jar-->
-            <scope>system</scope>
-            <systemPath>C:/path/to/plugin.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>ru.whoisamyy</groupId>
+            <groupId>io.github.whoisamyy</groupId>
             <artifactId>core</artifactId>
-            <version>0.0.2-RELEASE</version> <!--Last version of plugin.jar-->
-            <scope>system</scope>
-            <systemPath>C:/path/to/plugin.jar</systemPath>
+            <version>0.0.3-release</version>
         </dependency>
       ```
-###### there are some problems with importing .core, but you are unlikely to need it to create a plugin
 
 ## Compiling
 For gradle: 
