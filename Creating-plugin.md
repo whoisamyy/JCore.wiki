@@ -6,7 +6,7 @@ A plugin is a way of interacting with data sent to the server. It can be used to
 First, you need to create the project and import last version of [plugin](https://github.com/whoisamyy/JCore/releases/download/alpha-0.0.2/plugin-0.0.2.jar).
 - If you are using gradle
     - ```kotlin
-        implementation("io.github.whoisamyy:core:0.0.3-release")
+        implementation("io.github.whoisamyy:core:0.0.4-release")
       ```
 
 - If you are using maven
@@ -14,7 +14,7 @@ First, you need to create the project and import last version of [plugin](https:
         <dependency>
             <groupId>io.github.whoisamyy</groupId>
             <artifactId>core</artifactId>
-            <version>0.0.3-release</version>
+            <version>0.0.4-release</version>
         </dependency>
       ```
 
