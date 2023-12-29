@@ -3,7 +3,7 @@
 A plugin is a way of interacting with data sent to the server. It can be used to implement your own request processing logic, or for simple logging.
 ***
 ## Creation
-First, you need to create the project and import last version of [plugin](https://github.com/whoisamyy/JCore/releases/download/alpha-0.0.2/plugin-0.0.2.jar).
+First, you need to create the project and import last version of [plugin](https://github.com/whoisamyy/JCore/releases/download/v0.0.4-alpha/plugin.jar).
 - If you are using gradle
     - ```kotlin
         implementation("io.github.whoisamyy:core:0.0.4-release")
