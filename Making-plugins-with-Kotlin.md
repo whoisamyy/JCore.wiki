@@ -64,5 +64,6 @@ To create any follow these steps
 First, you need to compile your plugin to .jar and then move it to `../core/plugins`.
 Then you should be able to run your core in console and trigger events.
 ![output](https://media.discordapp.net/attachments/893592920597360641/1190334143821783070/image.png?ex=65a16c0f&is=658ef70f&hm=9b6252849a9703523cd7e41564bd5f7e6c399e029b968a10a90aa331822a5509&=&format=webp&quality=lossless)
+
 And/or write command
 ![command output](https://media.discordapp.net/attachments/893592920597360641/1190334179532099685/image.png?ex=65a16c17&is=658ef717&hm=18b9854e9cacef6b180302fe69bad038434e1fc9b59bcc4a227483358c8f2aec&=&format=webp&quality=lossless)
